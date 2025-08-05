@@ -1,4 +1,4 @@
-<img width="1672" height="636" alt="image" src="https://github.com/user-attachments/assets/40f386fe-82ce-4519-97ee-5470a9725355" />
+<img width="898" height="718" alt="image" src="https://github.com/user-attachments/assets/d535e58a-061e-4e85-9d79-86be9da63bd6" />
 
 ### Notes:
 - **BattleScreen.jsx** is the central UI component responsible for rendering the battle interface and capturing user actions (like selecting a move).
